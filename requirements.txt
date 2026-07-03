@@ -1,0 +1,11 @@
+streamlit
+pandas
+plotly
+nltk
+scikit-learn
+textblob
+wordcloud
+matplotlib
+seaborn
+transformers
+torch
